@@ -1,6 +1,6 @@
 # Attribution and project notice
 
-**NInfer SM75 · loktoto Edition** is maintained in [loktoto/ninfer-2080ti-22g](https://github.com/loktoto/ninfer-2080ti-22g).
+**NInfer SM75 · loktoto Edition** is maintained in [loktoto/ninfer-rtx-2080ti-22gb-windows](https://github.com/loktoto/ninfer-rtx-2080ti-22gb-windows).
 
 This repository contains source code derived from the open-source **NInfer** project originally developed by **Neroued**:
 - Upstream source: https://github.com/Neroued/ninfer
