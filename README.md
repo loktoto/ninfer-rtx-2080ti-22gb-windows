@@ -25,6 +25,10 @@ This community-maintained derivative of [NInfer](https://github.com/Neroued/ninf
 
 Do **not** infer hardware support, model quality, 64K/128K context reliability, or tok/s from a successful hosted CI compile. [Qualification criteria](docs/PROJECT-STATUS.md) require the exact packaged binaries on a physical 22GB SM75 device.
 
+## Keep the build and qualification attached to the same artifact
+
+For a Windows qualification result, record the source commit, exact ZIP and checksum, pinned model revision and SHA-256, NVIDIA driver, detected VRAM, runtime mode (Base, MTP or Vision), and which device checks actually ran. Record compile/package success independently from an actual RTX 2080 Ti result. Never carry measurements from a different model, runtime mode or candidate package over to a release. If a package or device result is missing, report that part as **not verified**.
+
 ## What we're building
 
 - **Turing-first CUDA:** work on SM75 launch bounds, GEMM, GDN, paged attention and VRAM-aware execution.
